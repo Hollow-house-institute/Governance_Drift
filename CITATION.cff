@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: "Bui"
+    given-names: "Amy Pierce"
+    alias: "Tokyo"
+title: "Governance Drift"
+version: "0.1.0-draft"
+date-released: "2026-12-26"
+url: "https://github.com/Hollow-house-institute/Governance_Drift"
